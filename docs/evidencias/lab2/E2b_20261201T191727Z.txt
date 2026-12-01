@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E031 · repo=antoniorep7/reservasalud · rama=main · commit=2ed44e7 · hora=2026-12-01T19:17:27Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/{owner}/{repo}/rulesets
+
+[{"id":28505185,"name":"main protegida","target":"branch","source_type":"Repository","source":"antoniorep7/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5YM0QqzgGy9GE","_links":{"self":{"href":"https://api.github.com/repos/antoniorep7/reservasalud/rulesets/28505185"},"html":{"href":"https://github.com/antoniorep7/reservasalud/rules/28505185"}},"created_at":"2026-12-01T20:06:01.392+01:00","updated_at":"2026-12-01T20:06:01.429+01:00"}]
+== CÓDIGO DE SALIDA: 0
