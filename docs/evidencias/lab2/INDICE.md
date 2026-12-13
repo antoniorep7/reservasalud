@@ -18,3 +18,8 @@
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261213T165732Z.txt](E11b_20261213T165732Z.txt) | `3f022f5` |  |
 | E13a | G1 en rojo: Trivy bloquea la CVE de python-multipart | [E13a_20261213T171306Z.txt](E13a_20261213T171306Z.txt) | `1185bf2` |  |
 | E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261213T171750Z.txt](E13b_20261213T171750Z.txt) | `81483a9` |  |
+| E12a | G0: Gitleaks bloquea un secreto | [E12a_20261213T172521Z.txt](E12a_20261213T172521Z.txt) | `62ad014` |  |
+| E12b | G0: import-linter bloquea un import prohibido | [E12b_20261213T172522Z.txt](E12b_20261213T172522Z.txt) | `62ad014` |  |
+| E12b | G0: import-linter bloquea un import prohibido | [E12b_20261213T172612Z.txt](E12b_20261213T172612Z.txt) | `62ad014` |  |
+| E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261213T172935Z.txt](E14a_20261213T172935Z.txt) | `9a393b6` |  |
+| E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261213T173658Z.txt](E14a_20261213T173658Z.txt) | `9a393b6` |  |
