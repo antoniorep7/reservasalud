@@ -17,3 +17,4 @@
 | E11a | Prueba de fuego: dos contratos rotos | [E11a_20261213T165732Z.txt](E11a_20261213T165732Z.txt) | `3f022f5` |  |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261213T165732Z.txt](E11b_20261213T165732Z.txt) | `3f022f5` |  |
 | E13a | G1 en rojo: Trivy bloquea la CVE de python-multipart | [E13a_20261213T171306Z.txt](E13a_20261213T171306Z.txt) | `1185bf2` |  |
+| E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261213T171750Z.txt](E13b_20261213T171750Z.txt) | `81483a9` |  |
