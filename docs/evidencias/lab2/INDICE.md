@@ -23,3 +23,5 @@
 | E12b | G0: import-linter bloquea un import prohibido | [E12b_20261213T172612Z.txt](E12b_20261213T172612Z.txt) | `62ad014` |  |
 | E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261213T172935Z.txt](E14a_20261213T172935Z.txt) | `9a393b6` |  |
 | E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261213T173658Z.txt](E14a_20261213T173658Z.txt) | `9a393b6` |  |
+| E14b | G3: la fusión sin aprobación se rechaza | [E14b_20261213T174029Z.txt](E14b_20261213T174029Z.txt) | `0b69659` |  |
+| E14c | G3: estado del PR sin aprobación | [E14c_20261213T174030Z.txt](E14c_20261213T174030Z.txt) | `0b69659` |  |
