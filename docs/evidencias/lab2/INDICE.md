@@ -6,3 +6,5 @@
 | E2 | Push directo a main rechazado por el ruleset | [E2_20261201T191725Z.txt](E2_20261201T191725Z.txt) | `d45c6d1` |  |
 | E2b | Ruleset activo en el repositorio | [E2b_20261201T191727Z.txt](E2b_20261201T191727Z.txt) | `2ed44e7` |  |
 | E3 | Reserva creada, historial y SMS en Mailpit | [E3_20261201T192301Z.txt](E3_20261201T192301Z.txt) | `b2c9a60` |  |
+| E4 | Línea base de SonarQube Cloud en main | [E4_20261213T155414Z.txt](E4_20261213T155414Z.txt) | `db12922` |  |
+| E5 | Hotspots y bus factor del historial; V(G) con Ruff | [E5_20261213T155601Z.txt](E5_20261213T155601Z.txt) | `db12922` |  |
