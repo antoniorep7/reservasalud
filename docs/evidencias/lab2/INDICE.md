@@ -11,3 +11,4 @@
 | E7a | Prueba de inyección SQL en rojo antes de corregir | [E7a_20261213T164652Z.txt](E7a_20261213T164652Z.txt) | `f554477` |  |
 | E7b | Prueba de inyección SQL en verde tras la consulta parametrizada | [E7b_20261213T164742Z.txt](E7b_20261213T164742Z.txt) | `f554477` |  |
 | E6 | Suite de caracterización completa en verde | [E6_20261213T164742Z.txt](E6_20261213T164742Z.txt) | `f554477` |  |
+| E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261213T165255Z.txt](E9_20261213T165255Z.txt) | `f5fc29e` |  |
