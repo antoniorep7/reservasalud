@@ -95,10 +95,10 @@ En el Lab 3 añadiremos más cobertura, mutation testing, tests de propiedades y
 
 | Gate | Cuándo | Qué se comprueba | Tipo | Responsable | Evidencia | Estado |
 |---|---|---|---|---|---|---|
-| G0 | Pre-commit local | Estilo, formato, secretos y contratos de arquitectura | Bloqueante | Autor (E031) | Hooks de `pre-commit` (Ruff, Gitleaks, `import-linter`), E12a/E12b | En curso (Lab 2) |
-| G1 | PR en CI | Build, tests, SAST con regla anti-SQLi y SCA sin CVE altas o críticas pendientes | Bloqueante | CI / Autor | GitHub Actions (`pytest`, `ruff`, `import-linter`, Semgrep, Trivy), E13a/E13b/E14a | En curso (Lab 2) |
-| G2 | Código nuevo | Quality gate `Sonar way`: issues, hotspots, cobertura y duplicación | Bloqueante | SonarQube Cloud / Autor | Check de Sonar en el PR, E13b | En curso (Lab 2) |
-| G3 | Antes del merge | Una aprobación de CODEOWNERS y todas las conversaciones resueltas | Bloqueante | Revisor | Aprobación, ruleset, E14b/E14c | En curso (Lab 2) |
+| G0 | Pre-commit local | Estilo, formato, secretos y contratos de arquitectura | Bloqueante | Autor (E031) | Hooks de `pre-commit` (Ruff, Gitleaks, `import-linter`), E12a/E12b | Implantado |
+| G1 | PR en CI | Build, tests, SAST con regla anti-SQLi y SCA sin CVE altas o críticas pendientes | Bloqueante | CI / Autor | GitHub Actions (`pytest`, `ruff`, `import-linter`, Semgrep, Trivy), E13a/E13b/E14a | Implantado |
+| G2 | Código nuevo | Quality gate `Sonar way`: issues, hotspots, cobertura y duplicación | Bloqueante | SonarQube Cloud / Autor | Check de Sonar en el PR, E13b | Implantado |
+| G3 | Antes del merge | Una aprobación de CODEOWNERS y todas las conversaciones resueltas | Bloqueante | Revisor | Aprobación, ruleset, E14b/E14c | Implantado |
 | G4 | Release | SBOM, firma y procedencia de artefactos | Bloqueante (sin firma no se despliega) | Pipeline | SBOM y firma en la release | Lab 4 |
 | G5 | Integración | E2E y DAST en el entorno de pruebas | Bloqueante para E2E; de aviso para DAST al principio | Pipeline / QA | Informes E2E y DAST | Lab 3 |
 | G6 | Despliegue | Canary vigilando métricas y SLO | Bloqueante (rollback automático si se incumple el SLO) | Operaciones | Métricas del canary y registro del despliegue | Lab 5 |
@@ -137,15 +137,15 @@ Pendiente para el Lab 5 (fallos de dependencias, timeouts y caos).
 
 | Métrica | Fuente | Línea base (Parte C) | v1.0.0 (Parte J) |
 |---|---|---|---|
-| Líneas de código (`ncloc`) | SonarQube (E4) | 431 | — |
-| Deuda técnica (`sqale_index`) | SonarQube (E4) | 36 min | — |
-| Ratio de deuda (`sqale_debt_ratio`) | SonarQube (E4) | 0.3% (A) | — |
-| Duplicación | SonarQube (E4) | 0.0% | — |
-| Vulnerabilidades / hotspots | SonarQube (E4) | 7 / 0 | — |
-| Complejidad máxima | Ruff `C901` (E5) | 13 (`reservar`) | — |
-| Concentración de cambios | `git log` / `shortlog` (E5) | `servicio_citas.py`: 10 commits, 8 de la misma persona | — |
-| Contratos de arquitectura | `lint-imports` | 0 (no había ninguno definido) | — |
-| Tests / cobertura | `pytest` / SonarQube | Solo el test de ejemplo | — |
+| Líneas de código (`ncloc`) | SonarQube (E4) | 431 | 385 |
+| Deuda técnica (`sqale_index`) | SonarQube (E4) | 36 min | 0 min |
+| Ratio de deuda (`sqale_debt_ratio`) | SonarQube (E4) | 0.3% (A) | 0.0% (A) |
+| Duplicación | SonarQube (E4) | 0.0% | 0.0% |
+| Vulnerabilidades / hotspots | SonarQube (E4) | 7 / 0 | 1 / 0 |
+| Complejidad máxima | Ruff `C901` (E5) | 13 (`reservar`) | 8 (`validar_solicitud`) |
+| Concentración de cambios | `git log` / `shortlog` (E5) | `servicio_citas.py`: 10 commits, 8 de la misma persona | `servicio_citas.py` eliminado; la lógica está repartida en `dominio`, `aplicacion`, `adaptadores` y `api` |
+| Contratos de arquitectura | `lint-imports` | 0 (no había ninguno definido) | 3 cumplidos, 0 rotos |
+| Tests / cobertura | `pytest` / SonarQube | Solo el test de ejemplo | 44 (31 de caracterización y 13 unitarios) / 99.3% |
 
 ## 13. Riesgos · Lab 2
 
