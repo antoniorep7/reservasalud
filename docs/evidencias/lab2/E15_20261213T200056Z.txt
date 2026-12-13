@@ -1,0 +1,18 @@
+== EVIDENCIA E15 · alumno=E031 · repo=antoniorep7/reservasalud · rama=main · commit=a6457bb · hora=2026-12-13T20:00:56Z
+== QUÉ DEMUESTRA: Release v1.0.0 publicada con el paquete de evidencias
+== ORDEN: gh release view v1.0.0
+
+title:	citas-api v1.0.0
+tag:	v1.0.0
+draft:	false
+prerelease:	false
+author:	antoniorep7
+created:	2026-12-13T20:00:27Z
+published:	2026-12-13T20:00:52Z
+url:	https://github.com/antoniorep7/reservasalud/releases/tag/v1.0.0
+asset:	evidencias-lab2-E031.tar.gz
+asset:	evidencias-lab2-E031.tar.gz.sha256
+--
+Cierre del Lab 2: citas-api pasa a arquitectura hexagonal con contratos de import-linter, 44 pruebas (31 de caracterización y 13 unitarias), inyección SQL corregida, python-multipart eliminada y gates G0-G3 implantados. Detalle en docs/quality/PLAN-ACS.md.
+
+== CÓDIGO DE SALIDA: 0
