@@ -12,3 +12,5 @@
 | E7b | Prueba de inyección SQL en verde tras la consulta parametrizada | [E7b_20261213T164742Z.txt](E7b_20261213T164742Z.txt) | `f554477` |  |
 | E6 | Suite de caracterización completa en verde | [E6_20261213T164742Z.txt](E6_20261213T164742Z.txt) | `f554477` |  |
 | E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261213T165255Z.txt](E9_20261213T165255Z.txt) | `f5fc29e` |  |
+| E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261213T165553Z.txt](E10a_20261213T165553Z.txt) | `db40037` |  |
+| E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261213T165614Z.txt](E10b_20261213T165614Z.txt) | `db40037` |  |

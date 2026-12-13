@@ -1,0 +1,18 @@
+== EVIDENCIA E10a · alumno=E031 · repo=antoniorep7/reservasalud · rama=test/unitarias · commit=db40037 · hora=2026-12-13T16:55:53Z
+== QUÉ DEMUESTRA: Medición: cinco ejecuciones de cada suite
+== ORDEN: bash scripts/medir_suites.sh
+
+31 passed, 13 deselected in 4.55s
+31 passed, 13 deselected in 2.48s
+31 passed, 13 deselected in 2.45s
+31 passed, 13 deselected in 2.43s
+31 passed, 13 deselected in 2.44s
+13 passed, 31 deselected in 0.31s
+13 passed, 31 deselected in 0.30s
+13 passed, 31 deselected in 0.30s
+13 passed, 31 deselected in 0.29s
+13 passed, 31 deselected in 0.30s
+car 31 pruebas · media 2.562 s · 82.6 ms/prueba
+uni 13 pruebas · media 0.018 s · 1.4 ms/prueba
+
+== CÓDIGO DE SALIDA: 0
