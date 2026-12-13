@@ -1,0 +1,21 @@
+== EVIDENCIA E12b · alumno=E031 · repo=antoniorep7/reservasalud · rama=test/pruebas-de-fuego · commit=62ad014 · hora=2026-12-13T17:25:22Z
+== QUÉ DEMUESTRA: G0: import-linter bloquea un import prohibido
+== ORDEN: git commit -am test: import prohibido
+
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check yaml...........................................(no files to check)Skipped
+check toml...........................................(no files to check)Skipped
+check for merge conflicts................................................Passed
+check for added large files..............................................Passed
+ruff check...............................................................Failed
+- hook id: ruff-check
+- files were modified by this hook
+
+Found 1 error (1 fixed, 0 remaining).
+
+ruff format..............................................................Passed
+Detect hardcoded secrets.................................................Passed
+Contratos de arquitectura (import-linter)................................Passed
+
+== CÓDIGO DE SALIDA: 1

@@ -1,0 +1,7 @@
+== EVIDENCIA E14c · alumno=E031 · repo=antoniorep7/reservasalud · rama=docs/evidencias-gates · commit=0b69659 · hora=2026-12-13T17:40:30Z
+== QUÉ DEMUESTRA: G3: estado del PR sin aprobación
+== ORDEN: gh pr view --json mergeStateStatus,reviewDecision
+
+{"mergeStateStatus":"BLOCKED","reviewDecision":"REVIEW_REQUIRED"}
+
+== CÓDIGO DE SALIDA: 0
